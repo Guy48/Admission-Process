@@ -85,18 +85,24 @@ The logic is verified using a pytest suite. You can run the tests by simply exec
 ## Running Instructions
 
 1) Install Dependencies
+
 Ensure you have Python installed, then install the required packages:
 ```
 pip install -r requirements.txt
 ```
+
 2) Run the Application
+
 Start the FastAPI server using Uvicorn:
 ```
 uvicorn app.main:app --reload
 ```
+
 3) View the Documentation
+
 Once the server is running, open your browser and navigate to:
 http://127.0.0.1:8000/docs to view and interact with the Swagger UI.
+
 4) Run the Tests
 To run the test suite, ensure your terminal is in the root directory and execute:
 ```
